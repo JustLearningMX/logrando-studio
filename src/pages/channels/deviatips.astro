@@ -7,6 +7,10 @@ import Shelf from "../../components/Shelf.astro";
 // tomados de cada publish_status.json del archivo (C:\OpenMontage-Content\devtip\<id>\).
 // Un video largo no lleva `tiktok` (sólo sale completo en YouTube) y sí `meta`.
 const videos: { title: string; tag: string; youtube: string; tiktok?: string; facebook?: string; meta?: string; tiktokParts?: string[] }[] = [
+  { title: "Patrón Adapter con un ejemplo: los patrones estructurales",
+    tag: "Video largo · Patrones de diseño 05", youtube: "https://youtu.be/zEdjOQ_YioI", facebook: "https://www.facebook.com/reel/1703947131088102/",
+    tiktokParts: ["https://www.tiktok.com/@deviatips/video/7713608054025047317", "https://www.tiktok.com/@deviatips/video/7713608285680586005", "https://www.tiktok.com/@deviatips/video/7713608380631289108"],
+    meta: "Los estructurales y Adapter: cuando una pieza no encaja · 3 capítulos · 13 min" },
   { title: "¿Por qué mi base de datos guardó un pedido de nadie?", tag: "SQL · medio",
     youtube: "https://youtu.be/hHgaorAT4cc", tiktok: "https://www.tiktok.com/@deviatips/video/7713418261903281429", facebook: "https://www.facebook.com/reel/1169964125507739/" },
   { title: "¿Por qué Python nunca llega al 10?", tag: "Python · básico",
