@@ -7,6 +7,12 @@ import Shelf from "../../components/Shelf.astro";
 // tomados de cada publish_status.json del archivo (C:\OpenMontage-Content\devtip\<id>\).
 // Un video largo no lleva `tiktok` (sólo sale completo en YouTube) y sí `meta`.
 const videos: { title: string; tag: string; youtube: string; tiktok?: string; facebook?: string; meta?: string; tiktokParts?: string[] }[] = [
+  { title: "¿Por qué SQLite repitió un número de pedido?", tag: "SQL · medio",
+    youtube: "https://youtu.be/OqQzWqnGC6E", tiktok: "https://www.tiktok.com/@deviatips/video/7714223781622844692", facebook: "https://www.facebook.com/reel/3780025762153480/" },
+  { title: "¿Por qué Python guardó mi archivo fuera de la carpeta?", tag: "Python · medio",
+    youtube: "https://youtu.be/yo-JqzqLRE0", facebook: "https://www.facebook.com/reel/1693959745456621/" },
+  { title: "¿Por qué mi objeto de JavaScript se desordenó solo?", tag: "JavaScript · medio",
+    youtube: "https://youtu.be/SWqJ6BK3-3w", tiktok: "https://www.tiktok.com/@deviatips/video/7714223912355204373", facebook: "https://www.facebook.com/reel/1940345916929451/" },
   { title: "Patrón Adapter con un ejemplo: los patrones estructurales",
     tag: "Video largo · Patrones de diseño 05", youtube: "https://youtu.be/zEdjOQ_YioI", facebook: "https://www.facebook.com/reel/1703947131088102/",
     tiktokParts: ["https://www.tiktok.com/@deviatips/video/7713608054025047317", "https://www.tiktok.com/@deviatips/video/7713608285680586005", "https://www.tiktok.com/@deviatips/video/7713608380631289108"],
