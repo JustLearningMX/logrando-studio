@@ -7,6 +7,16 @@ import Shelf from "../../components/Shelf.astro";
 // tomados de cada publish_status.json del archivo (C:\OpenMontage-Content\devtip\<id>\).
 // Un video largo no lleva `tiktok` (sólo sale completo en YouTube) y sí `meta`.
 const videos: { title: string; tag: string; youtube: string; tiktok?: string; facebook?: string; meta?: string; tiktokParts?: string[] }[] = [
+  { title: "Patrón Composite con un ejemplo: secciones dentro de secciones",
+    tag: "Video largo · Patrones de diseño 07", youtube: "https://youtu.be/E-4VpOM8EXQ", facebook: "https://www.facebook.com/reel/2744404882660992/",
+    tiktokParts: ["https://www.tiktok.com/@deviatips/video/7716550532764044565", "https://www.tiktok.com/@deviatips/video/7716550626074709254"],
+    meta: "Composite, el árbol: la carta del restaurante, con secciones dentro de secciones · 3 capítulos · 13 min" },
+  { title: "¿Por qué mi mejor cliente nunca llega a oro en SQL?", tag: "SQL · básico",
+    youtube: "https://youtu.be/lEV7F_CL84o", tiktok: "https://www.tiktok.com/@deviatips/video/7716598943223762177", facebook: "https://www.facebook.com/reel/2251017599152532/" },
+  { title: "¿Por qué Python guardó mi fecha de diciembre en enero?", tag: "Python · medio",
+    youtube: "https://youtu.be/saZd8unCS5s", tiktok: "https://www.tiktok.com/@deviatips/video/7716598822687853845", facebook: "https://www.facebook.com/reel/1099517599797588/" },
+  { title: "¿Por qué JavaScript le cobra el envío más caro a todos?", tag: "JavaScript · básico",
+    youtube: "https://youtu.be/7BF5AI7gj8w", tiktok: "https://www.tiktok.com/@deviatips/video/7716598672854764820", facebook: "https://www.facebook.com/reel/1163180862755614/" },
   { title: "Patrón Bridge con un ejemplo: cuando las clases se multiplican",
     tag: "Video largo · Patrones de diseño 06", youtube: "https://youtu.be/G3EhEIZN0Hc", facebook: "https://www.facebook.com/reel/2024085408552447/",
     tiktokParts: ["https://www.tiktok.com/@deviatips/video/7716419514535120148", "https://www.tiktok.com/@deviatips/video/7716420083521899828", "https://www.tiktok.com/@deviatips/video/7716420170117352725"],
