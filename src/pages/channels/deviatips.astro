@@ -7,6 +7,10 @@ import Shelf from "../../components/Shelf.astro";
 // tomados de cada publish_status.json del archivo (C:\OpenMontage-Content\devtip\<id>\).
 // Un video largo no lleva `tiktok` (sólo sale completo en YouTube) y sí `meta`.
 const videos: { title: string; tag: string; youtube: string; tiktok?: string; facebook?: string; meta?: string; tiktokParts?: string[] }[] = [
+  { title: "Patrón Bridge con un ejemplo: cuando las clases se multiplican",
+    tag: "Video largo · Patrones de diseño 06", youtube: "https://youtu.be/G3EhEIZN0Hc", facebook: "https://www.facebook.com/reel/2024085408552447/",
+    tiktokParts: ["https://www.tiktok.com/@deviatips/video/7716419514535120148", "https://www.tiktok.com/@deviatips/video/7716420083521899828", "https://www.tiktok.com/@deviatips/video/7716420170117352725"],
+    meta: "Bridge, el puente: dos familias en vez de dieciséis clases · 3 capítulos · 14 min" },
   { title: "¿Por qué SQLite dice que mi saludo es 0?", tag: "SQL · básico",
     youtube: "https://youtu.be/oHpw6u1Z5Ac", tiktok: "https://www.tiktok.com/@deviatips/video/7714411048433880341", facebook: "https://www.facebook.com/reel/2192509208323738/" },
   { title: "¿Por qué mi diccionario de Python perdió una llave?", tag: "Python · medio",
