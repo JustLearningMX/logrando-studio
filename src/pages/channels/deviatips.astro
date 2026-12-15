@@ -7,6 +7,12 @@ import Shelf from "../../components/Shelf.astro";
 // tomados de cada publish_status.json del archivo (C:\OpenMontage-Content\devtip\<id>\).
 // Un video largo no lleva `tiktok` (sólo sale completo en YouTube) y sí `meta`.
 const videos: { title: string; tag: string; youtube: string; tiktok?: string; facebook?: string; meta?: string; tiktokParts?: string[] }[] = [
+  { title: "¿Por qué SQLite borró el nombre de mi clienta?", tag: "SQL · medio",
+    youtube: "https://youtu.be/3lOfF8UU6vY", tiktok: "https://www.tiktok.com/@deviatips/video/7719379161403477269", facebook: "https://www.facebook.com/reel/1921253828888939/" },
+  { title: "¿Por qué Python pone a Zoe antes que a Ana?", tag: "Python · básico",
+    youtube: "https://youtu.be/AJYx-9o89Gg", tiktok: "https://www.tiktok.com/@deviatips/video/7719379076573678849", facebook: "https://www.facebook.com/reel/29487886384184953/" },
+  { title: "¿Por qué JavaScript dice que un emoji mide 2?", tag: "JavaScript · medio",
+    youtube: "https://youtu.be/2-1r3D0nezI", tiktok: "https://www.tiktok.com/@deviatips/video/7719378941483420948", facebook: "https://www.facebook.com/reel/2072870900068035/" },
   { title: "Patrón Decorator con un ejemplo: mismo pedido, distinto total",
     tag: "Video largo · Patrones de diseño 08", youtube: "https://youtu.be/5Hj2iFqvMYg", facebook: "https://www.facebook.com/reel/1500001928749150/",
     tiktokParts: ["https://www.tiktok.com/@deviatips/video/7719334423866379521", "https://www.tiktok.com/@deviatips/video/7719334627587951892", "https://www.tiktok.com/@deviatips/video/7719334661511630132"],
