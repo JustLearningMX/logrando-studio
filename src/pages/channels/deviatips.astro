@@ -7,6 +7,8 @@ import Shelf from "../../components/Shelf.astro";
 // tomados de cada publish_status.json del archivo (C:\OpenMontage-Content\devtip\<id>\).
 // Un video largo no lleva `tiktok` (sólo sale completo en YouTube) y sí `meta`.
 const videos: { title: string; tag: string; youtube: string; tiktok?: string; facebook?: string; meta?: string; tiktokParts?: string[] }[] = [
+  { title: "¿Por qué Python dice que la mitad de -7 es -4?", tag: "Python · básico",
+    youtube: "https://youtu.be/baDQ4FTAFAc", tiktok: "https://www.tiktok.com/@deviatips/video/7723382345952234758", facebook: "https://www.facebook.com/reel/975514028828558/" },
   { title: "¿Por qué SQL desapareció una de mis columnas?", tag: "SQL · básico",
     youtube: "https://youtu.be/OYrkDNrS-S4", tiktok: "https://www.tiktok.com/@deviatips/video/7721766613166476564", facebook: "https://www.facebook.com/reel/1555602783287846/" },
   { title: "¿Por qué Python dejó entrar a alguien que no está en la lista?", tag: "Python · básico",
